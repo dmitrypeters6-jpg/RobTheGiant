@@ -1,6 +1,18 @@
 ROB THE GIANT  /  UI & FX
-30 transparent PNGs. All textures are static. No flipbook grids.
+40 transparent PNGs. All textures are static. No flipbook grids.
 Pair tabs and capstones in the order below. Display at 64 px and 128 px respectively.
+
+Shop icons
+icon_Backpack.png   512 x 512   Backpack
+icon_Coin.png   512 x 512   Coin
+icon_DoubleEarnings.png   512 x 512   Double Earnings
+icon_Insurance.png   512 x 512   Insurance
+icon_Lullaby.png   512 x 512   Lullaby
+icon_PotChicken.png   512 x 512   Pot Chicken
+icon_PotClassic.png   512 x 512   Pot Classic
+icon_PotGong.png   512 x 512   Pot Gong
+icon_PotHorn.png   512 x 512   Pot Horn
+icon_Potion.png   512 x 512   Potion
 
 Skill tabs
 tab_Sneaking.png   512 x 512   Sneaking
