@@ -1,0 +1,53 @@
+ROB THE GIANT  /  UI & FX
+30 transparent PNGs. All textures are static. No flipbook grids.
+Pair tabs and capstones in the order below. Display at 64 px and 128 px respectively.
+
+Skill tabs
+tab_Sneaking.png   512 x 512   Sneaking
+tab_Hauling.png   512 x 512   Hauling
+tab_Explorer.png   512 x 512   Explorer
+tab_Homestead.png   512 x 512   Homestead
+tab_Arena.png   512 x 512   Arena
+tab_Collector.png   512 x 512   Collector
+tab_Social.png   512 x 512   Social
+
+Capstones
+capstone_GhostOfTheNursery.png   512 x 512   Ghost Of The Nursery
+capstone_TitanPorter.png   512 x 512   Titan Porter
+capstone_WorldWanderer.png   512 x 512   World Wanderer
+capstone_DreamHome.png   512 x 512   Dream Home
+capstone_ArenaLegend.png   512 x 512   Arena Legend
+capstone_MasterCollector.png   512 x 512   Master Collector
+capstone_SuperstarDJ.png   512 x 512   Superstar DJ
+
+Bonk
+vfx_Bonk.png   1024 x 1024   Bonk
+vfx_HitSpark.png   1024 x 1024   Hit Spark
+
+Slam and throw
+vfx_DangerCircle.png   1024 x 1024   Danger Circle
+
+Chest opening
+vfx_ChestSparkles.png   1024 x 1024   Chest Sparkles
+vfx_ChestRays.png   1024 x 1024   Chest Rays
+
+House styles
+decor_RoseCottage.png   512 x 512   Rose Cottage
+decor_MintCabin.png   512 x 512   Mint Cabin
+decor_LilacVilla.png   512 x 512   Lilac Villa
+decor_SunnyBarn.png   512 x 512   Sunny Barn
+decor_BrickTownhouse.png   512 x 512   Brick Townhouse
+decor_StoneKeep.png   512 x 512   Stone Keep
+decor_CandyHouse.png   512 x 512   Candy House
+decor_FrostLodge.png   512 x 512   Frost Lodge
+
+Noise meter
+ui_NoiseFrame.png   1024 x 128   Noise Frame
+ui_NoiseSleeping.png   512 x 512   Noise Sleeping
+ui_NoiseAlert.png   512 x 512   Noise Alert
+
+Use BONK in its supplied colors. Tint HitSpark in engine.
+Use the same red DangerCircle for slam and throw. Center on impact and match the visible outer edge to the hit radius. The ring spans about 96% of the canvas diameter.
+Tint ChestRays and ChestSparkles separately. Place rays behind the lid and sparks above it.
+Put a dark track and a clipped fill behind NoiseFrame. Keep an 8:1 aspect ratio. The opening runs from about (31,31) to (993,97) in source pixels. Swap Sleeping for Alert in the same slot when the giant wakes.
+Decor previews are illustrations based on the settings. Check against the models before publishing.
