@@ -1,0 +1,128 @@
+Filename,Group,Label,Width,Height
+badge_FirstPlush.png,badge,First Plush,512,512
+badge_Goal10M.png,badge,Goal10M,512,512
+badge_Goal2_5M.png,badge,Goal 2.5M,512,512
+badge_Goal5M.png,badge,Goal5M,512,512
+badge_GrannyCollection.png,badge,Granny Collection,512,512
+badge_KingCollection.png,badge,King Collection,512,512
+badge_SleepyCollection.png,badge,Sleepy Collection,512,512
+frame_Button_Felt.png,frame,Button Felt,256,128
+frame_ProgressBar.png,frame,Progress Bar,1024,128
+frame_Toast_Ribbon.png,frame,Toast Ribbon,1024,192
+frame_Tooltip_Felt.png,frame,Tooltip Felt,512,512
+icon_Chest_Golden_Closed.png,Chest,Golden Closed,512,512
+icon_Chest_Golden_Open.png,Chest,Golden Open,512,512
+icon_Chest_Silver_Closed.png,Chest,Silver Closed,512,512
+icon_Chest_Silver_Open.png,Chest,Silver Open,512,512
+icon_Chest_Wooden_Closed.png,Chest,Wooden Closed,512,512
+icon_Chest_Wooden_Open.png,Chest,Wooden Open,512,512
+icon_Cosmetic_Bowtie.png,Cosmetic,Bowtie,512,512
+icon_Cosmetic_ChonkScarf.png,Cosmetic,Chonk Scarf,512,512
+icon_Cosmetic_LeafHat.png,Cosmetic,Leaf Hat,512,512
+icon_Cosmetic_SleepyCap.png,Cosmetic,Sleepy Cap,512,512
+icon_Cosmetic_SparkleStar.png,Cosmetic,Sparkle Star,512,512
+icon_Cosmetic_TinyCrown.png,Cosmetic,Tiny Crown,512,512
+icon_Lullaby_Golden.png,Lullaby,Golden,512,512
+icon_Lullaby_Hum.png,Lullaby,Hum,512,512
+icon_Lullaby_MusicBox.png,Lullaby,Music Box,512,512
+icon_Move_BlazeBreath.png,Move,Blaze Breath,512,512
+icon_Move_BoulderSeed.png,Move,Boulder Seed,512,512
+icon_Move_BubbleShield.png,Move,Bubble Shield,512,512
+icon_Move_ClawSwipe.png,Move,Claw Swipe,512,512
+icon_Move_EmberPop.png,Move,Ember Pop,512,512
+icon_Move_FinSlap.png,Move,Fin Slap,512,512
+icon_Move_FireDash.png,Move,Fire Dash,512,512
+icon_Move_Fireball.png,Move,Fireball,512,512
+icon_Move_LeafyRest.png,Move,Leafy Rest,512,512
+icon_Move_PressureJet.png,Move,Pressure Jet,512,512
+icon_Move_ShellBonk.png,Move,Shell Bonk,512,512
+icon_Move_StarSpark.png,Move,Star Spark,512,512
+icon_Move_ThornTrap.png,Move,Thorn Trap,512,512
+icon_Move_TideWave.png,Move,Tide Wave,512,512
+icon_Move_VinePull.png,Move,Vine Pull,512,512
+icon_Move_WaterBolt.png,Move,Water Bolt,512,512
+icon_PotWhistle.png,PotWhistle,Pot Whistle,512,512
+icon_Room_Bed_T1.png,Room,Bed Plain,512,512
+icon_Room_Bed_T2.png,Room,Bed Cosy,512,512
+icon_Room_Bed_T3.png,Room,Bed Deluxe,512,512
+icon_Room_Fireplace_T1.png,Room,Fireplace Plain,512,512
+icon_Room_Fireplace_T2.png,Room,Fireplace Cosy,512,512
+icon_Room_Fireplace_T3.png,Room,Fireplace Deluxe,512,512
+icon_Room_Lamp_T1.png,Room,Lamp Plain,512,512
+icon_Room_Lamp_T2.png,Room,Lamp Cosy,512,512
+icon_Room_Lamp_T3.png,Room,Lamp Deluxe,512,512
+icon_Room_Rug_T1.png,Room,Rug Plain,512,512
+icon_Room_Rug_T2.png,Room,Rug Cosy,512,512
+icon_Room_Rug_T3.png,Room,Rug Deluxe,512,512
+icon_Room_Table_T1.png,Room,Table Plain,512,512
+icon_Room_Table_T2.png,Room,Table Cosy,512,512
+icon_Room_Table_T3.png,Room,Table Deluxe,512,512
+icon_Room_WindowSeat_T1.png,Room,Window Seat Plain,512,512
+icon_Room_WindowSeat_T2.png,Room,Window Seat Cosy,512,512
+icon_Room_WindowSeat_T3.png,Room,Window Seat Deluxe,512,512
+icon_Skill_BeastHP.png,Skill,Beast HP,512,512
+icon_Skill_CarrySpeed.png,Skill,Carry Speed,512,512
+icon_Skill_ChestLuck.png,Skill,Chest Luck,512,512
+icon_Skill_Cosiness.png,Skill,Cosiness,512,512
+icon_Skill_DJTrack.png,Skill,DJTrack,512,512
+icon_Skill_Emote.png,Skill,Emote,512,512
+icon_Skill_Income.png,Skill,Income,512,512
+icon_Skill_Quality.png,Skill,Quality,512,512
+icon_Skill_Quiet.png,Skill,Quiet,512,512
+icon_Skill_Title.png,Skill,Title,512,512
+icon_Skill_TradeSlot.png,Skill,Trade Slot,512,512
+icon_Skill_UltCharge.png,Skill,Ult Charge,512,512
+icon_Skill_YardSlot.png,Skill,Yard Slot,512,512
+icon_Stat_Cosiness.png,Stat,Cosiness,512,512
+icon_Stat_Income.png,Stat,Income,512,512
+icon_Stat_SkillPoint.png,Stat,Skill Point,512,512
+icon_Ult_InfernoRing.png,Ult,Inferno Ring,512,512
+icon_Ult_Overgrowth.png,Ult,Overgrowth,512,512
+icon_Ult_Tsunami.png,Ult,Tsunami,512,512
+icon_Yard_PetPlush.png,Yard,Pet Plush,512,512
+icon_Yard_PlushOfTheDay.png,Yard,Plush Of The Day,512,512
+icon_Yard_Swing.png,Yard,Swing,512,512
+icon_Yard_VisitorBell.png,Yard,Visitor Bell,512,512
+icon_Yard_WaterGarden.png,Yard,Water Garden,512,512
+portrait_AcornKnight.png,portrait,Acorn Knight,512,512
+portrait_CherryMochi.png,portrait,Cherry Mochi,512,512
+portrait_ChiliPup.png,portrait,Chili Pup,512,512
+portrait_Chime.png,portrait,Chime,512,512
+portrait_Coglet.png,portrait,Coglet,512,512
+portrait_CoinCrab.png,portrait,Coin Crab,512,512
+portrait_CrayonCrab.png,portrait,Crayon Crab,512,512
+portrait_CrownCat.png,portrait,Crown Cat,512,512
+portrait_CrumbDragon.png,portrait,Crumb Dragon,512,512
+portrait_DewFrog.png,portrait,Dew Frog,512,512
+portrait_Dumpling.png,portrait,Dumpling,512,512
+portrait_DustPuff.png,portrait,Dust Puff,512,512
+portrait_GemGecko.png,portrait,Gem Gecko,512,512
+portrait_GoldenGoose.png,portrait,Golden Goose,512,512
+portrait_InkBlot.png,portrait,Ink Blot,512,512
+portrait_JamSlime.png,portrait,Jam Slime,512,512
+portrait_JamToast.png,portrait,Jam Toast,512,512
+portrait_LanternFly.png,portrait,Lantern Fly,512,512
+portrait_LostSock.png,portrait,Lost Sock,512,512
+portrait_Midnight.png,portrait,Midnight,512,512
+portrait_MossMole.png,portrait,Moss Mole,512,512
+portrait_NightNibbler.png,portrait,Night Nibbler,512,512
+portrait_PaperCrane.png,portrait,Paper Crane,512,512
+portrait_PetalPixie.png,portrait,Petal Pixie,512,512
+portrait_SlipperSlug.png,portrait,Slipper Slug,512,512
+portrait_SpoonSprite.png,portrait,Spoon Sprite,512,512
+portrait_TeacupTurtle.png,portrait,Teacup Turtle,512,512
+portrait_Tick.png,portrait,Tick,512,512
+portrait_Tock.png,portrait,Tock,512,512
+portrait_VelvetBat.png,portrait,Velvet Bat,512,512
+portrait_WaffleCub.png,portrait,Waffle Cub,512,512
+portrait_WhiskWisp.png,portrait,Whisk Wisp,512,512
+tab_Base_Decor.png,tab,Decor,512,512
+tab_Base_Quality.png,tab,Quality,512,512
+tab_Base_Rooms.png,tab,Rooms,512,512
+tab_Base_Styles.png,tab,Styles,512,512
+tab_Base_Yard.png,tab,Yard,512,512
+ui_Arena_ChallengeCard.png,ui,Challenge Card,1024,512
+ui_Arena_Defeat.png,ui,Defeat,1024,384
+ui_Arena_HPFrame.png,ui,HPFrame,1024,128
+ui_Arena_UltMeter.png,ui,Ult Meter,512,512
+ui_Arena_Victory.png,ui,Victory,1024,384

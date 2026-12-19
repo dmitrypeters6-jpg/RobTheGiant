@@ -1,0 +1,13 @@
+ROB THE GIANT  /  PACK 3
+127 new static transparent PNGs. Use the exact names from Manifest.csv. Preserve the previous 113. The 32 portraits bring the plush collection to 47. No replacement giant portraits or thumbnails are included pending Studio reference images.
+Room tiers T1 Plain, T2 Cosy, T3 Deluxe. Crossfade between matching chest states. Cosmetics are inventory illustrations. The game team handles fitting items to the models.
+All rectangles below use source pixels from the upper left. Right and bottom edges are exclusive.
+Button 256 x 128 | nine-slice center (32,32) to (224,96).
+Tooltip 512 x 512 | nine-slice center (88,88) to (424,424).
+Toast 1024 x 192 | center message at (512,79), inside (160,32) to (864,126).
+Progress and arena HP 1024 x 128 | transparent rounded opening (26,26) to (998,102), 972 x 76 with radius 38. Put a rounded track and clipped fill behind the frame. Preserve the 8:1 ratio.
+Ultimate 512 x 512 | center (256,256). Put the radial charge behind the rim, within radius 185. The 12 ticks are static.
+Victory and Defeat 1024 x 384 | overlay localized text at (512,157) within x 256–768, y 68–246. Gold stars indicate victory and lavender moons indicate defeat.
+Challenge 1024 x 512 | center portraits at (261,212) and (763,212), diameter 208. Reserve y 342–456 for live names and controls.
+Charged moves are Blaze Breath, Pressure Jet and Boulder Seed. The other 13 Move files are regular attacks. Ult files are the three ultimates. Fire #ff7a3d, Water #4eaaff, Leaf #68cc6e.
+Badges use a plush, cap, flower and crown for first plush and the three collections. Numeric badges use 2.5M, 5M and 10M. No paid passes included.
